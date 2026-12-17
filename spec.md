@@ -102,8 +102,7 @@ sdp:DatasetShape
 		sh:minCount 1
     ] ;
 	sh:property [
-        sh:path dcat:theme ;
-        sh:minCount 1
+        sh:path dcat:theme
     ] ;
 	sh:property [
 		sh:path dcat:inSeries ;
