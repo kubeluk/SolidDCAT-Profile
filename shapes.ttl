@@ -49,9 +49,7 @@ sprof:DatasetShape
         sh:node sprof:DistributionShape ;
     ] ;
     sh:property [
-        sh:path dcat:theme ;
-        sh:nodeKind sh:IRI ;
-        sh:minCount 1
+        sh:path dcat:theme
     ] .
 
 sprof:DistributionShape
@@ -87,9 +85,7 @@ sprof:DatasetSeriesShape
         sh:node sprof:DistributionShape ;
     ] ;
     sh:property [
-        sh:path dcat:theme ;
-        sh:nodeKind sh:IRI ;
-        sh:minCount 1
+        sh:path dcat:theme
     ] ;
     sh:property [
         sh:path dcat:seriesMember ;
